@@ -25,7 +25,7 @@ body[data-theme="dark"] .city-strip{background:#20242b}
 body[data-theme="dark"] .theme-toggle .sun{display:block}body[data-theme="dark"] .theme-toggle .moon{display:none}
 .theme-toggle .moon{display:block}
 .testimonial-shell{position:relative;overflow:hidden;max-width:920px;margin:0 auto}.testimonial-track{display:flex;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.testimonial{min-width:100%;padding:34px;background:#f7f7f4;border:1px solid #d7d9dc;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.testimonial blockquote{margin:0;color:#333b48;font-size:clamp(19px,2.5vw,28px);line-height:1.45;letter-spacing:-.025em}.testimonial .person{font-size:13px;font-weight:900;color:#17191d;margin-top:22px}.testimonial .role{font-size:11px;color:#6d7580;margin-top:3px}.testimonial .case-tag{display:inline-block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#2857d9;font-weight:900;margin-bottom:13px}.testimonial .case-mark{font-size:14px;letter-spacing:.08em;font-weight:900;color:#17191d;border:1px solid #d7d9dc;padding:13px 16px;max-width:180px;text-align:center}.testimonial-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px}.testimonial-controls button{background:transparent;border:1px solid #6b7480;color:inherit;padding:9px 13px;cursor:pointer}.testimonial-dots{display:flex;gap:7px}.testimonial-dots button{width:8px;height:8px;border:0;border-radius:50%;padding:0;background:#9ca3af}.testimonial-dots button[aria-current="true"]{background:#2857d9;width:23px;border-radius:8px}.client-note{font-size:11px;color:#818894;text-align:center;margin-top:15px}.team-strip{display:grid;grid-template-columns:1fr 1fr;min-height:330px;background:#17191d;color:white}.team-photo{position:relative;min-height:330px}.team-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8)}.team-copy{padding:55px clamp(24px,6vw,80px);align-self:center}.team-copy h2{font-size:clamp(34px,4vw,48px);line-height:1.03;letter-spacing:-.06em;margin:14px 0}.team-copy p{font-size:14px;color:#c0c6d0;max-width:420px}
-.wa-float{position:fixed;right:23px;bottom:23px;z-index:50;display:flex;align-items:center;gap:11px;background:#fff;color:#17191d;padding:11px 16px 11px 12px;border-radius:50px;box-shadow:0 8px 30px #0003;font-size:12px;font-weight:850;transition:transform .2s}.wa-float:hover{transform:translateY(-3px)}.wa-icon{width:35px;height:35px;border-radius:50%;background:#25d366;display:grid;place-items:center;color:#fff}.wa-icon svg{width:21px;height:21px;fill:currentColor}.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+.wa-float{position:fixed;right:23px;bottom:23px;z-index:50;display:flex;align-items:center;gap:11px;background:#fff;color:#17191d;padding:11px 16px 11px 12px;border-radius:50px;box-shadow:0 8px 30px #0003;font-size:12px;font-weight:850;transition:transform .2s}.wa-float:hover{transform:translateY(-3px)}.wa-icon{width:35px;height:35px;border-radius:50%;background:#25d366;display:grid;place-items:center;color:#fff}.wa-icon svg{width:21px;height:21px;fill:currentColor}.reveal{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.city-strip{grid-template-columns:1fr}.city-photo{min-height:300px}.city-copy{padding:42px 28px}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:72px 28px}.hero-photo{min-height:440px}.intro{grid-template-columns:1fr;gap:18px}.services-grid{grid-template-columns:repeat(2,1fr)}.about-layout,.contact-grid{grid-template-columns:1fr;gap:35px}.about-image{min-height:390px}.section-head{display:block}.section-head p{margin-top:14px}.navlinks{gap:15px}.portfolio-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.faq-grid{grid-template-columns:1fr}}@media(max-width:620px){.city-photo{min-height:245px}.wrap{width:calc(100% - 34px)}.nav{height:72px}.brand{min-width:0}.brand svg{width:37px;height:37px}.brand-name{font-size:19px}.brand-tag{font-size:8px}.menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#202329;padding:18px 22px;flex-direction:column;align-items:flex-start;border-top:1px solid #343941}.navlinks.open{display:flex}.navcta{display:none}.hero-copy{padding:62px 22px}.hero h1{font-size:57px}.hero-photo{min-height:350px}.ticker-inner{flex-wrap:wrap;justify-content:flex-start;gap:10px 22px;font-size:9px}.intro,.section{padding:64px 0}.intro-copy{font-size:16px}.services-grid{grid-template-columns:1fr}.service{min-height:0}.service img{height:190px}.about-image{min-height:310px}.process-grid,.proof-grid{grid-template-columns:1fr}.portfolio-grid{grid-template-columns:1fr}.project{min-height:290px}.contact{padding:62px 0}.contact form{grid-template-columns:1fr}.contact form>*{grid-column:1/-1}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.wa-float{right:13px;bottom:13px;padding:8px 12px 8px 8px}.wa-icon{width:33px;height:33px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
@@ -75,11 +75,76 @@ const SUPABASE_URL='https://ykakzxnprqzxdogzxjek.supabase.co';const SUPABASE_KEY
 const themeToggle=document.getElementById('themeToggle'),themeLabel=document.getElementById('themeLabel');function applyTheme(t){document.body.dataset.theme=t;themeLabel.textContent=t==='dark'?'Light mode':'Dark mode';themeToggle.setAttribute('aria-label','Switch to '+(t==='dark'?'light':'dark')+' mode')}let savedTheme='light';try{savedTheme=localStorage.getItem('pixora-theme')||'light'}catch(e){}applyTheme(savedTheme);themeToggle.addEventListener('click',()=>{const next=document.body.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('pixora-theme',next)}catch(e){}});
 const safe=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
-async function loadPublicContent(){try{const [sr,pr,settingsRes]=await Promise.all([fetch(SUPABASE_URL+'/rest/v1/services?select=*&active=eq.true&order=sort_order.asc',{headers:apiHeaders}),fetch(SUPABASE_URL+'/rest/v1/projects?select=*&published=eq.true&order=sort_order.asc',{headers:apiHeaders}),fetch(SUPABASE_URL+'/rest/v1/site_settings?select=key,value',{headers:apiHeaders})]);if(settingsRes.ok){const settings=await settingsRes.json();settings.forEach(x=>{if(x.key==='founder_image_url'&&x.value)document.getElementById('founderPortrait').src=x.value;if(x.key==='team_image_url'&&x.value)document.getElementById('teamPortrait').src=x.value)});const annText=settings.find(x=>x.key==='announcement_text')?.value||'';const annActive=settings.find(x=>x.key==='announcement_active')?.value==='true';const annUrl=settings.find(x=>x.key==='announcement_url')?.value||'';if(annText&&annActive){const bar=document.getElementById('announcementBar');document.getElementById('announcementText').textContent=annText;const link=document.getElementById('announcementLink');if(annUrl){try{const target=new URL(annUrl,window.location.origin);if(target.protocol==='https:'||target.protocol==='http:'){link.href=target.href;link.hidden=false}}catch(err){console.warn('Invalid announcement URL ignored')}}bar.hidden=false;document.getElementById('announcementClose').addEventListener('click',()=>bar.remove())}}
-if(sr.ok){const services=await sr.json();if(services.length){document.getElementById('serviceGrid').innerHTML=services.map((x,n)=>'<article class="service">'+(x.image_url?'<img src="'+safe(x.image_url)+'" alt="'+safe(x.title)+'" loading="lazy">':'')+(x.video_url?'<video src="'+safe(x.video_url)+'" controls playsinline preload="metadata" style="width:100%;max-height:220px;background:#111"></video>':'')+'<div class="service-body '+(x.image_url?'':'text-only')+'"><span class="num">'+String(n+1).padStart(2,'0')+' / '+safe(x.category||'PIXORA')+'</span><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p></div></article>').join('')}else{document.getElementById('serviceGrid').innerHTML='<div class="empty-project">Our services are being updated. Please contact us and we will help you find the right solution.</div>'}}
-if(pr.ok){const projects=await pr.json();if(projects.length){document.getElementById('projectGrid').innerHTML=projects.map((x,n)=>'<article class="project">'+(x.image_url?'<img src="'+safe(x.image_url)+'" alt="'+safe(x.title)+'" loading="lazy">':'')+(x.video_url?'<video src="'+safe(x.video_url)+'" controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;background:#111"></video>':'')+'<div class="project-copy"><small>'+String(n+1).padStart(2,'0')+' / '+safe(x.category||'SELECTED WORK')+'</small><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p></div></article>').join('')}else{document.getElementById('projectGrid').innerHTML='<div class="empty-project">The portfolio is being built. New work will appear here as projects are completed and published.</div>'}}
-if(sr.ok){const services=await (await fetch(SUPABASE_URL+'/rest/v1/services?select=title,slug&active=eq.true&order=sort_order.asc',{headers:apiHeaders})).json();const select=document.querySelector('select[name="service_slug"]');if(select&&services.length)select.innerHTML='<option value="">What do you need?</option>'+services.map(x=>'<option value="'+safe(x.slug)+'">'+safe(x.title)+'</option>').join('')}
-}catch(e){console.warn('PIXORA content could not be refreshed',e);const sg=document.getElementById('serviceGrid'),pg=document.getElementById('projectGrid');if(sg&&sg.textContent.includes('Loading services'))sg.innerHTML='<div class="empty-project">Services could not be loaded right now. Please refresh or contact PIXORA on WhatsApp.</div>';if(pg&&pg.textContent.toLowerCase().includes('loading'))pg.innerHTML='<div class="empty-project">Our portfolio is being updated. Contact us to discuss relevant project examples.</div>'}}
+async function loadPublicContent(){
+  const fallbackServices=[
+    ['Software & Application Development','Custom software, business systems and applications shaped around the way you work.'],
+    ['Web Design & Development','Responsive websites that explain your offer clearly and make it easy for customers to contact you.'],
+    ['Graphic Design & Brand Identity','Consistent visual identities, marketing materials and digital design.'],
+    ['3D Modelling & Visualisation','3D assets, product visuals and environment modelling for digital projects.'],
+    ['Video Editing & Motion Graphics','Professional edits, motion graphics and visual content for digital platforms.'],
+    ['Networking & IT Solutions','Practical network setup, troubleshooting and IT support for homes and businesses.'],
+    ['CCTV & Security Systems','Security camera planning, installation support and system configuration.'],
+    ['Digital Automation & Smart Solutions','Workflow automation and connected tools that reduce repetitive work.']
+  ];
+  const renderServices=items=>{
+    const grid=document.getElementById('serviceGrid');
+    if(!grid)return;
+    grid.innerHTML=items.map((x,n)=>'<article class="service">'+(x.image_url?'<img src="'+safe(x.image_url)+'" alt="'+safe(x.title)+'" loading="lazy">':'')+(x.video_url?'<video src="'+safe(x.video_url)+'" controls playsinline preload="metadata" style="width:100%;max-height:220px;background:#111"></video>':'')+'<div class="service-body '+(x.image_url?'':'text-only')+'"><span class="num">'+String(n+1).padStart(2,'0')+' / '+safe(x.category||'PIXORA')+'</span><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p></div></article>').join('');
+  };
+  const renderProjects=items=>{
+    const grid=document.getElementById('projectGrid');
+    if(!grid)return;
+    if(!items.length){grid.innerHTML='<div class="empty-project">Our public portfolio is being updated. Tell us what you are planning and we can share relevant examples privately.</div>';return}
+    grid.innerHTML=items.map((x,n)=>'<article class="project">'+(x.image_url?'<img src="'+safe(x.image_url)+'" alt="'+safe(x.title)+'" loading="lazy">':'')+(x.video_url?'<video src="'+safe(x.video_url)+'" controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;background:#111"></video>':'')+'<div class="project-copy"><small>'+String(n+1).padStart(2,'0')+' / '+safe(x.category||'SELECTED WORK')+'</small><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p></div></article>').join('');
+  };
+  const getJSON=async(path)=>{
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),7000);
+    try{
+      const response=await fetch(SUPABASE_URL+path,{headers:apiHeaders,signal:controller.signal,cache:'no-store'});
+      if(!response.ok)throw new Error('Supabase returned '+response.status+' for '+path);
+      return await response.json();
+    }finally{clearTimeout(timer)}
+  };
+  let services=fallbackServices.map(x=>({title:x[0],description:x[1],category:'PIXORA'}));
+  let projects=[];
+  try{
+    const data=await getJSON('/rest/v1/services?select=*&active=eq.true&order=sort_order.asc');
+    if(Array.isArray(data)&&data.length)services=data;
+  }catch(error){console.warn('PIXORA services fallback:',error)}
+  renderServices(services);
+  const select=document.querySelector('select[name="service_slug"]');
+  if(select){
+    try{
+      const options=await getJSON('/rest/v1/services?select=title,slug&active=eq.true&order=sort_order.asc');
+      if(Array.isArray(options)&&options.length)select.innerHTML='<option value="">What do you need?</option>'+options.map(x=>'<option value="'+safe(x.slug)+'">'+safe(x.title)+'</option>').join('');
+    }catch(error){console.warn('PIXORA enquiry service list:',error)}
+  }
+  try{projects=await getJSON('/rest/v1/projects?select=*&published=eq.true&order=sort_order.asc')}catch(error){console.warn('PIXORA projects:',error)}
+  renderProjects(Array.isArray(projects)?projects:[]);
+  try{
+    const settings=await getJSON('/rest/v1/site_settings?select=key,value');
+    if(Array.isArray(settings)){
+      settings.forEach(x=>{
+        if(x.key==='founder_image_url'&&x.value){const el=document.getElementById('founderPortrait');if(el)el.src=x.value}
+        if(x.key==='team_image_url'&&x.value){const el=document.getElementById('teamPortrait');if(el)el.src=x.value}
+      });
+      const annText=settings.find(x=>x.key==='announcement_text')?.value||'';
+      const annActive=settings.find(x=>x.key==='announcement_active')?.value==='true';
+      const annUrl=settings.find(x=>x.key==='announcement_url')?.value||'';
+      const bar=document.getElementById('announcementBar');
+      if(bar&&annText&&annActive){
+        const message=document.getElementById('announcementText');
+        const link=document.getElementById('announcementLink');
+        if(message)message.textContent=annText;
+        if(link&&annUrl){try{const target=new URL(annUrl,window.location.origin);if(target.protocol==='https:'||target.protocol==='http:'){link.href=target.href;link.hidden=false}}catch(error){console.warn('Invalid announcement URL ignored')}}
+        bar.hidden=false;
+        const close=document.getElementById('announcementClose');
+        if(close)close.addEventListener('click',()=>bar.remove(),{once:true});
+      }
+    }
+  }catch(error){console.warn('PIXORA optional site settings:',error)}
+}
 loadPublicContent();
 (function(){const el=document.getElementById('heroRotator');if(!el)return;const phrases=['software that solves real problems','design that makes brands clearer','digital systems that save time','technology built around your work'];let i=0;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{i=(i+1)%phrases.length;el.textContent=phrases[i];el.style.animation='none';void el.offsetWidth;el.style.animation='rotatorIn .55s ease both'},3400)})();
 (function(){const track=document.getElementById('testimonialTrack'),dots=[...document.querySelectorAll('#testimonialDots button')];if(!track)return;let index=0,timer;function show(n){index=(n+dots.length)%dots.length;track.style.transform='translateX(-'+(index*100)+'%)';dots.forEach((d,i)=>d.setAttribute('aria-current',i===index?'true':'false'))}function restart(){clearInterval(timer);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(index+1),6500)}document.getElementById('testimonialPrev').addEventListener('click',()=>{show(index-1);restart()});document.getElementById('testimonialNext').addEventListener('click',()=>{show(index+1);restart()});dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);restart()}));const shell=document.querySelector('.testimonial-shell');shell.addEventListener('mouseenter',()=>clearInterval(timer));shell.addEventListener('mouseleave',restart);restart()})();
