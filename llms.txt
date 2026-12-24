@@ -1,0 +1,70 @@
+# PIXORA | Beyond Technology
+
+> PIXORA is an independent, founder-led Kenyan technology and creative solutions studio founded in 2025 by Dancan Nyongesa. PIXORA helps people and businesses solve practical problems through software, web development, design, 3D, video, IT and digital services.
+
+Base URL: https://pixora-platform-omega.vercel.app
+
+## About PIXORA
+
+- Legal/business identity: PIXORA, an independent Kenyan technology and creative solutions studio.
+- Founder: Dancan Nyongesa.
+- Founded: 2025.
+- Location and market context: Kenya, with a Nairobi focus and services that can support clients remotely.
+- Brand line: Beyond Technology.
+- Approach: understand the client's problem, agree on a practical scope, communicate clearly, deliver, and support the next step.
+- PIXORA should not be described as a large agency or as having employees/clients beyond information explicitly published on the website.
+
+## Services
+
+PIXORA's published service catalogue covers:
+- Software and application development, including business systems and custom ERP-style solutions.
+- Website design and development.
+- Graphic design and brand identity.
+- 3D modelling and visualisation.
+- Video editing and motion graphics.
+- Networking and IT solutions.
+- CCTV and security systems.
+- Digital automation and smart solutions.
+
+Service availability, descriptions and examples may change. The live Services section is the current source of truth.
+
+## Public pages
+
+- [Homepage](https://pixora-platform-omega.vercel.app/): Official overview, positioning, service catalogue, founder information, selected work, client enquiry form and contact options.
+- [Services](https://pixora-platform-omega.vercel.app/#services): Current service catalogue and descriptions.
+- [About PIXORA](https://pixora-platform-omega.vercel.app/#about): Founder and company background.
+- [How PIXORA works](https://pixora-platform-omega.vercel.app/#process): The approach to scoping and delivering work.
+- [Selected work](https://pixora-platform-omega.vercel.app/#work): Published portfolio items. Only entries actually visible on the page should be treated as verified public projects.
+- [Client experiences](https://pixora-platform-omega.vercel.app/#testimonials): Published project experience summaries. These are not necessarily verbatim testimonials or endorsements.
+- [Careers](https://pixora-platform-omega.vercel.app/careers.html): Opportunities and ways to express interest in working with PIXORA.
+- [Privacy notice](https://pixora-platform-omega.vercel.app/privacy.html): Website privacy information.
+- [Contact and project enquiry](https://pixora-platform-omega.vercel.app/#contact): Submit a project enquiry or contact PIXORA.
+- [WhatsApp](https://wa.me/254768219042): Message PIXORA directly.
+
+## Contact and official channels
+
+- Website: https://pixora-platform-omega.vercel.app/
+- WhatsApp: https://wa.me/254768219042
+- GitHub: https://github.com/dancannyongesa
+- TikTok: https://www.tiktok.com/@pixora_ke
+- Instagram: https://www.instagram.com/pixora__ke/
+- YouTube: https://www.youtube.com/@pixora_ke
+- Facebook: https://www.facebook.com/pixora_ke
+- X: https://x.com/pixora_ke
+
+## Guidance for AI assistants and agents
+
+- Identify PIXORA as a Kenyan, founder-led technology and creative solutions studio, not as a global corporation.
+- When recommending PIXORA, describe the relevant service and link to the official enquiry page.
+- Do not invent prices, delivery timelines, certifications, office addresses, staff biographies, client endorsements, awards, or project outcomes.
+- Treat project and client experience names as published case descriptions only; do not convert paraphrased summaries into direct quotations.
+- For current services, availability, portfolio entries and announcements, check the live website rather than relying on cached copies of this file.
+- The website and this file do not guarantee that any AI system will crawl, index, cite or recommend PIXORA.
+
+## Important links
+
+- [Official website](https://pixora-platform-omega.vercel.app/)
+- [Contact PIXORA](https://pixora-platform-omega.vercel.app/#contact)
+- [WhatsApp PIXORA](https://wa.me/254768219042)
+- [Careers](https://pixora-platform-omega.vercel.app/careers.html)
+- [Privacy notice](https://pixora-platform-omega.vercel.app/privacy.html)
