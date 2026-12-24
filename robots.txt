@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://pixora-platform-omega.vercel.app/sitemap.xml
